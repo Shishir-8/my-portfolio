@@ -4,7 +4,6 @@ import "./globals.css";
 import ThemeProvider from "../providers/theme-provider";
 import { FlickeringGrid } from "../components/ui/flickering-grid";
 import { TooltipProvider } from "../components/ui/tooltip";
-import DockSection from "../components/common/dock-section";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -46,7 +45,7 @@ export default function RootLayout({
               {children}
             </TooltipProvider>
           </div>
-          <DockSection />
+          {/* <DockSection /> */}
         </ThemeProvider>
       </body>
     </html>
